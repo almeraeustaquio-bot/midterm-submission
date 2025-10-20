@@ -1,4 +1,4 @@
-# midterm-submission# midterm-submission
+# midterm-submission
  
 ## Problem Statemen
 As we observed the printing services offered by Nongs Printing Shop, we noticed that the establishment has a small space to facilitate students inside the shop and they have few printers which cannot accomodate the needs of the student whp avail their printing services.
